@@ -1,0 +1,6 @@
+{
+  "name": "Humwork",
+  "description": "Six-screen interactive Humwork mobile app with layered animated swipes, one-tap OpenCode connection simulation, and USDC payouts on Base and Polygon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
